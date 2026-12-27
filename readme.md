@@ -48,6 +48,7 @@ Many of these have a free plan that is enough for one small site. Search and aud
 - [Later](https://later.com) - Visual planning for Instagram and TikTok.
 - [Metricool](https://metricool.com) - Scheduling and reporting in one.
 - [Hootsuite](https://www.hootsuite.com) - Scheduling and monitoring for teams.
+- [Sofia](https://www.sofia-post.com/en) - Schedules social posts from WhatsApp, with four free posts per network each month and optional paid plans.
 
 ## Pages and design
 
