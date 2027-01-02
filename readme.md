@@ -55,6 +55,7 @@ Many of these have a free plan that is enough for one small site. Search and aud
 - [Carrd](https://carrd.co) - One-page sites in minutes, nearly free.
 - [Unbounce](https://unbounce.com) - Landing pages with A/B tests.
 - [Canva](https://www.canva.com) - Graphics from templates.
+- [GenPlenty](https://genplenty.com/image-to-video) - Paid tool for animating product photos into short clips for landing pages.
 
 ## Automation and customer records
 
